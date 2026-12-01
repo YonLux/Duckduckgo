@@ -1,5 +1,5 @@
 ## 课程设计快速说明
----
+
 ### 训练动作 shimmy （摇肩舞）
 如下述视频：
 <video width="600" controls>
@@ -15,3 +15,11 @@
 ### 实验改进
 由于ppo架构和该项目已经趋于成熟我们将在AC层面上进行改进调整。提出了风险自适应的平滑策略网络。
 详细见文档4.3节
+
+---
+### 主要的代码书写在以下文件夹
+/mycode
+/src/tasks/mdp.py
+/src/tasks/microduck_shimmy_env_cfg.py
+![alt text](image-1.png)
+![alt text](image-2.png)
