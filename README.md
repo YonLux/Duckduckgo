@@ -1,7 +1,7 @@
 ## 课程设计快速说明
 
 ### 训练动作 shimmy （摇肩舞）
-如下述视频：
+如下述视频：   在 "mycode\_shimmy_model4500_behind.mp4"  中。
 <video width="600" controls>
   <source src="mycode\_shimmy_model4500_behind.mp4" type="video/mp4">
 
@@ -18,8 +18,8 @@
 
 ---
 ### 主要的代码书写在以下文件夹
-/mycode
-/src/tasks/mdp.py
-/src/tasks/microduck_shimmy_env_cfg.py
+- /mycode
+- /src/tasks/mdp.py
+- /src/tasks/microduck_shimmy_env_cfg.py
 ![alt text](image-1.png)
 ![alt text](image-2.png)
